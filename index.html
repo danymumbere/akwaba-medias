@@ -1,0 +1,54 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Akwaba Medias - Générateur de Débats Bibliques pour Jeunes</title><meta name="description" content="Générez instantanément des débats éthiques et des questions bibliques pour vos cellules de jeunesse du vendredi soir. Conçu pour Marc-Aurèle et les leaders."><meta name="keywords" content="cellule de jeunes, débat biblique, éthique chrétienne, responsable jeunesse, akwaba medias, abidjan, paris"><link rel="canonical" href="https://danymumbere.github.io/akwaba-medias/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="Akwaba Medias - Générateur de Débats Bibliques pour Jeunes"><meta property="og:description" content="Générez instantanément des débats éthiques et des questions bibliques pour vos cellules de jeunesse du vendredi soir. Conçu pour Marc-Aurèle et les leaders."><meta property="og:url" content="https://danymumbere.github.io/akwaba-medias/"><meta property="og:image" content="https://danymumbere.github.io/akwaba-medias/og.svg"><meta property="og:image:alt" content="Akwaba Medias - Générateur de Débats Bibliques pour Jeunes"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Akwaba Medias - Générateur de Débats Bibliques pour Jeunes"><meta name="twitter:description" content="Générez instantanément des débats éthiques et des questions bibliques pour vos cellules de jeunesse du vendredi soir. Conçu pour Marc-Aurèle et les leaders."><meta name="twitter:image" content="https://danymumbere.github.io/akwaba-medias/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Akwaba Medias - Générateur de Débats Bibliques pour Jeunes","description":"Générez instantanément des débats éthiques et des questions bibliques pour vos cellules de jeunesse du vendredi soir. Conçu pour Marc-Aurèle et les leaders.","url":"https://danymumbere.github.io/akwaba-medias/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><div class="app-container">
+  
+    <h1>Akwaba Medias</h1>
+    <p class="subtitle">Générateur de débats éthiques & Q&R bibliques</p>
+  
+
+  <nav class="app-nav">
+    <button id="nav-home" data-feature="mobile-first-ui" class="nav-btn active">Accueil</button>
+    <button id="nav-generator" data-feature="instant-generator" class="nav-btn">Générateur</button>
+    <button id="nav-library" data-feature="local-storage" class="nav-btn">Favoris</button>
+    <button id="nav-timer" data-feature="timer-session" class="nav-btn">Chrono Live</button>
+    <button id="nav-faq" data-feature="faq-objections" class="nav-btn">FAQ & Théologie</button>
+  </nav>
+
+  <main class="app-main">
+    <section id="section-home" class="app-section active">
+      <h2>Bienvenue</h2>
+      <p>Animez vos cellules de jeunes du vendredi soir.</p>
+    </section>
+
+    <section id="section-generator" class="app-section">
+      <h2>Générateur</h2>
+      <select id="theme-select" data-feature="filter-by-theme">
+        <option value="all">Tous</option>
+      </select>
+      <select id="age-select" data-feature="instant-generator">
+        <option value="16-25">16-25 ans</option>
+      </select>
+      <button id="btn-generate" data-feature="instant-generator">Générer mon débat express</button>
+      <div id="result-container" data-feature="instant-generator"></div>
+      <button id="btn-save" data-feature="local-storage">Sauvegarder dans mes favoris</button>
+      <button id="btn-whatsapp" data-feature="whatsapp-export">Partager sur WhatsApp</button>
+    </section>
+
+    <section id="section-library" class="app-section">
+      <h2>Favoris</h2>
+      <ul id="favorites-list" data-feature="local-storage"></ul>
+    </section>
+
+    <section id="section-timer" class="app-section" data-feature="offline-mode">
+      <h2>Chrono</h2>
+      <div id="timer-display" data-feature="timer-session">15:00</div>
+      <div id="timer-phase">Phase : Accroche</div>
+      <button id="timer-start" data-feature="timer-session">Démarrer le chrono</button>
+    </section>
+
+    <section id="section-faq" class="app-section" data-feature="theological-sandbox">
+      <h2>FAQ</h2>
+      <button id="objection-toggle" data-feature="faq-objections">Voir les réponses aux objections</button>
+      <div id="objection-content">Contenu des objections</div>
+    </section>
+  </main>
+</div>
+<footer class="tlm"><p>Créé par <a href="https://thelampsmark.pages.dev/" target="_blank" rel="noopener">The Lamp's Mark</a></p><p>Cette application est gratuite. Pour la soutenir : mobile money Africell <strong>0906253050</strong></p><p><a href="https://wa.me/?text=Akwaba%20Medias%20-%20G%C3%A9n%C3%A9rateur%20de%20D%C3%A9bats%20Bibliques%20pour%20Jeunes%20https%3A%2F%2Fdanymumbere.github.io%2Fakwaba-medias%2F" target="_blank" rel="noopener">Partager sur WhatsApp</a> · <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdanymumbere.github.io%2Fakwaba-medias%2F" target="_blank" rel="noopener">Facebook</a> · <button type="button" id="tlm-share">Partager</button></p></footer><script>document.getElementById('tlm-share').onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>alert('Lien copié'))</script><script type="module" src="js/app.js"></script></body></html>
