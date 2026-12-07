@@ -1,7 +1,7 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Akwaba Medias - Générateur de Débats Bibliques pour Jeunes</title><meta name="description" content="Générez instantanément des débats éthiques et des questions bibliques pour vos cellules de jeunesse du vendredi soir. Conçu pour Marc-Aurèle et les leaders."><meta name="keywords" content="cellule de jeunes, débat biblique, éthique chrétienne, responsable jeunesse, akwaba medias, abidjan, paris"><link rel="canonical" href="https://danymumbere.github.io/akwaba-medias/"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a7d6c"><meta property="og:type" content="website"><meta property="og:site_name" content="The Lamp's Mark"><meta property="og:title" content="Akwaba Medias - Générateur de Débats Bibliques pour Jeunes"><meta property="og:description" content="Générez instantanément des débats éthiques et des questions bibliques pour vos cellules de jeunesse du vendredi soir. Conçu pour Marc-Aurèle et les leaders."><meta property="og:url" content="https://danymumbere.github.io/akwaba-medias/"><meta property="og:image" content="https://danymumbere.github.io/akwaba-medias/og.svg"><meta property="og:image:alt" content="Akwaba Medias - Générateur de Débats Bibliques pour Jeunes"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Akwaba Medias - Générateur de Débats Bibliques pour Jeunes"><meta name="twitter:description" content="Générez instantanément des débats éthiques et des questions bibliques pour vos cellules de jeunesse du vendredi soir. Conçu pour Marc-Aurèle et les leaders."><meta name="twitter:image" content="https://danymumbere.github.io/akwaba-medias/og.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Akwaba Medias - Générateur de Débats Bibliques pour Jeunes","description":"Générez instantanément des débats éthiques et des questions bibliques pour vos cellules de jeunesse du vendredi soir. Conçu pour Marc-Aurèle et les leaders.","url":"https://danymumbere.github.io/akwaba-medias/","applicationCategory":"LifestyleApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"creator":{"@type":"Organization","name":"The Lamp's Mark","url":"https://thelampsmark.pages.dev/"}}</script><link rel="stylesheet" href="style.css"></head><body><div class="app-container">
   
     <h1>Akwaba Medias</h1>
-    <p class="subtitle">Générateur de débats éthiques & Q&R bibliques</p>
+    <p class="subtitle">Générateur de débats éthiques & Q&R bibliques pour cellules de jeunes</p>
   
 
   <nav class="app-nav">
@@ -14,40 +14,87 @@
 
   <main class="app-main">
     <section id="section-home" class="app-section active">
-      <h2>Bienvenue</h2>
-      <p>Animez vos cellules de jeunes du vendredi soir.</p>
+      <h2>Bienvenue sur Akwaba Medias</h2>
+      <p>L’outil idéal pour dynamiser vos cellules de jeunes du vendredi soir. Préparez des débats profonds, ancrés dans l’Écriture et adaptés aux questionnements de la génération actuelle.</p>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>⚡ Générateur Express</h3>
+          <p>Créez instantanément un kit complet (verset, accroche, modération) selon le thème et l’âge.</p>
+        </div>
+        <div class="feature-card">
+          <h3>📖 Ancrage Biblique</h3>
+          <p>Des versets évangéliques solides pour garder le cap sur la vérité divine.</p>
+        </div>
+        <div class="feature-card">
+          <h3>⏱️ Chrono Live</h3>
+          <p>Structurez votre réunion en 3 temps clés : Accroche, Débat et Synthèse.</p>
+        </div>
+      </div>
     </section>
 
     <section id="section-generator" class="app-section">
-      <h2>Générateur</h2>
-      <select id="theme-select" data-feature="filter-by-theme">
-        <option value="all">Tous</option>
-      </select>
-      <select id="age-select" data-feature="instant-generator">
-        <option value="16-25">16-25 ans</option>
-      </select>
-      <button id="btn-generate" data-feature="instant-generator">Générer mon débat express</button>
-      <div id="result-container" data-feature="instant-generator"></div>
-      <button id="btn-save" data-feature="local-storage">Sauvegarder dans mes favoris</button>
-      <button id="btn-whatsapp" data-feature="whatsapp-export">Partager sur WhatsApp</button>
+      <h2>Générateur de Débat Express</h2>
+      <p class="section-desc">Sélectionnez vos critères pour générer un sujet percutant.</p>
+
+      <div class="form-group">
+        <label for="theme-select">Choisir un thème</label>
+        <select id="theme-select" data-feature="filter-by-theme">
+          <option value="all">Tous les thèmes</option>
+          <option value="reseaux">Réseaux Sociaux</option>
+          <option value="couple">Couple & Relations</option>
+          <option value="identite">Identité & Estime</option>
+          <option value="doutes">Doutes & Foi</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="age-select">Tranche d’âge</label>
+        <select id="age-select" data-feature="instant-generator">
+          <option value="12-15">Adolescents (12-15 ans)</option>
+          <option value="16-25" selected>Jeunes (16-25 ans)</option>
+          <option value="tous">Tous publics</option>
+        </select>
+      </div>
+
+      <button id="btn-generate" data-feature="instant-generator" class="btn primary">Générer mon débat express</button>
+
+      <div id="result-container" data-feature="instant-generator" class="result-box">
+        <p class="placeholder-text">Votre kit de débat apparaîtra ici...</p>
+      </div>
+
+      <div class="action-buttons">
+        <button id="btn-save" data-feature="local-storage" class="btn secondary" disabled>Sauvegarder dans mes favoris</button>
+        <button id="btn-whatsapp" data-feature="whatsapp-export" class="btn success" disabled>Partager sur WhatsApp</button>
+      </div>
     </section>
 
     <section id="section-library" class="app-section">
-      <h2>Favoris</h2>
-      <ul id="favorites-list" data-feature="local-storage"></ul>
+      <h2>Mes Favoris & Sessions Sauvegardées</h2>
+      <p class="section-desc">Retrouvez ici tous les kits de débat enregistrés pour vos prochaines réunions.</p>
+      <ul id="favorites-list" data-feature="local-storage" class="favorites-list">
+        <li class="empty-list">Aucun favori enregistré pour le moment.</li>
+      </ul>
     </section>
 
     <section id="section-timer" class="app-section" data-feature="offline-mode">
-      <h2>Chrono</h2>
-      <div id="timer-display" data-feature="timer-session">15:00</div>
-      <div id="timer-phase">Phase : Accroche</div>
-      <button id="timer-start" data-feature="timer-session">Démarrer le chrono</button>
+      <h2>Chronomètre & Animation Live</h2>
+      <p class="section-desc">Gérez le timing de votre cellule de jeunes en toute sérénité.</p>
+      <div class="timer-card">
+        <div id="timer-display" data-feature="timer-session" class="timer-display">15:00</div>
+        <div id="timer-phase" class="timer-phase">Phase : Accroche & Icebreaker</div>
+        <button id="timer-start" data-feature="timer-session" class="btn primary">Démarrer le chrono</button>
+      </div>
     </section>
 
     <section id="section-faq" class="app-section" data-feature="theological-sandbox">
-      <h2>FAQ</h2>
-      <button id="objection-toggle" data-feature="faq-objections">Voir les réponses aux objections</button>
-      <div id="objection-content">Contenu des objections</div>
+      <h2>FAQ & Réflexion Théologique</h2>
+      <p class="section-desc">Tout ce que vous devez savoir sur l’utilisation d’outils modernes au service de l’Évangile.</p>
+      <button id="objection-toggle" data-feature="faq-objections" class="btn outline">Voir les réponses aux objections</button>
+      <div id="objection-content" class="objection-content hidden">
+        <h3>L’intelligence artificielle remplace-t-elle l’Esprit Saint ?</h3>
+        <p>Absolument pas. Akwaba Medias est un simple assistant logistique conçu pour stimuler la réflexion. La transformation des cœurs et l’onction appartiennent exclusivement à l’Esprit Saint.</p>
+      </div>
     </section>
   </main>
 </div>
